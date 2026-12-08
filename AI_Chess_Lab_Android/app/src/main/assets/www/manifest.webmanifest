@@ -1,0 +1,11 @@
+{
+  "name": "AI Chess Lab",
+  "short_name": "AI Chess Lab",
+  "description": "Свободная шахматная доска с локальным анализом Stockfish",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111318",
+  "theme_color": "#111318",
+  "orientation": "portrait",
+  "icons": []
+}
